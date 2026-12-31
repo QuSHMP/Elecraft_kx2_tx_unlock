@@ -13,7 +13,7 @@ Open the official `bmcu0302.hex` in a text editor. Each line below is one row.
 Replace the stock row with the patched row. Only one byte changes per row.
 The last two hex digits are a checksum, so they change too.
 
-**Row 1 — 160 m (1.8–2.0 MHz), optional** — line 3021, `0x00BCBC`, `02` → `01`
+**Row 1 — 160 m (1.8–2.0 MHz), NOT RECOMMENDED** — line 3021, `0x00BCBC`, `02` → `01`
 
 ```
 stock   :10BCB000030EBDC1DBFF040EBEC1DBFF020EDF5C65
