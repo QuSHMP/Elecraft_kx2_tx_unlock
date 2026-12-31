@@ -45,12 +45,12 @@ filters are not touched.
 1. Save your settings with KX2 Utility. Back up the original `.hex`.
 2. Download MCU 3.02 from Elecraft:
    `ftp.elecraft.com/KX2/firmware/bmcu0302.hex`
-3. Modify the .hex.
+3. Put the modified .hex in the KX2 Utility firmware folder, renamed to bmcu0302.hex
 4. Run a normal firmware update. Power-cycle the radio.
 5. Set `ATU MD = BYP`. Connect a 50 ohm dummy load. Start at 1–2 W.
 6. Tune the band and key briefly (1–2 s). `BND END` must be gone.
    
-## 160 m warning (row 1)
+## 160 m warning 
 
 The KX2 has no 160 m low-pass or band-pass filter. The lowest sections are
 LPF80 and BPF80, designed for 80 m.
