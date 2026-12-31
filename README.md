@@ -77,7 +77,7 @@ Flash the original `bmcu0302.hex` again. The patch is removed.
   The patched lines have valid checksums.
 - These rows open frequency ranges, not only amateur bands. Row 3 opens
   2–32 MHz. Transmit only where your licence allows it.
-- 11 m (row 2): 25.000–27.999 MHz opens. Rules differ by country.
+- 11 m (row 2): 25.000–27.999 MHz opens.
 - At 27 MHz the power and SWR readings may
   be off.
 
