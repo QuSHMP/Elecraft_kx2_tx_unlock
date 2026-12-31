@@ -39,10 +39,10 @@ filters are not touched.
 
 ## Which rows to use
 
-| You want | Rows to change | File |
+| You want | Rows to change |
 |---|---|---|
-| Open TX, 160 m locked (recommended) | 2 + 3 | |
-| Full open TX, 1–32 MHz | 1 + 2 + 3 | |
+| Open TX, 160 m locked (recommended) | 2 + 3 |
+| Full open TX, 1–32 MHz | 1 + 2 + 3 |
 
 - Row 3 alone opens 2.000–24.999 and 28.000–32.000 MHz. 25–27 MHz stays
   blocked until row 2 is also applied.
