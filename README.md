@@ -49,9 +49,7 @@ filters are not touched.
 4. Run a normal firmware update. Power-cycle the radio.
 5. Set `ATU MD = BYP`. Connect a 50 ohm dummy load. Start at 1–2 W.
 6. Tune the band and key briefly (1–2 s). `BND END` must be gone.
-7. Watch supply current and PA temperature. Read power on an external meter.
-8. Check harmonics before you connect an antenna.
-
+   
 ## 160 m warning (row 1)
 
 The KX2 has no 160 m low-pass or band-pass filter. The lowest sections are
@@ -61,16 +59,13 @@ LPF80 and BPF80, designed for 80 m.
   1.85 MHz and about 0.2 dB at 3.7 MHz. The PA gets little 1.85 MHz drive and
   much more 2nd harmonic. Drive may run out.
 - LPF80 does not reject the 2nd harmonic (3.6–4.0 MHz) well.
-- RX is also weak on 160 m (about 15–20 dB down), so do not judge TX by RX.
 
 If you open 160 m:
 
 1. Use a 50 ohm external 160 m LPF at the antenna jack. 7th order, cutoff
    about 2.1–2.3 MHz, rated 10 W or more.
-2. Better still, add a BPF80 bypass or a 160 m BPF at low level. A LPF only
-   cleans the output. It cannot restore the drive.
-3. Test into a dummy load with an external wattmeter and spectrum analyser.
-4. Use 1.800–1.999 MHz only. Do not transmit in the AM broadcast band.
+2. Test into a dummy load with an external wattmeter and spectrum analyser.
+
 
 ## Go back
 
@@ -83,7 +78,7 @@ Flash the original `bmcu0302.hex` again. The patch is removed.
 - These rows open frequency ranges, not only amateur bands. Row 3 opens
   2–32 MHz. Transmit only where your licence allows it.
 - 11 m (row 2): 25.000–27.999 MHz opens. Rules differ by country.
-- At 27 MHz the radio uses its 12 m band slot. Power and SWR readings may
+- At 27 MHz the power and SWR readings may
   be off.
-- At 160 m the radio uses the 80 m slot. Power and SWR readings may be off.
+
 - You flash modified firmware at your own risk.
