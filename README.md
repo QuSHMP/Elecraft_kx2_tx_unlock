@@ -45,8 +45,7 @@ filters are not touched.
 1. Save your settings with KX2 Utility. Back up the original `.hex`.
 2. Download MCU 3.02 from Elecraft:
    `ftp.elecraft.com/KX2/firmware/bmcu0302.hex`
-3. Put `bmcu0302_open_tx.hex` (or `bmcu0302_open_tx_160m.hex`) in the KX2
-   Utility firmware folder, renamed to `bmcu0302.hex`.
+3. Modify the .HEX.
 4. Run a normal firmware update. Power-cycle the radio.
 5. Set `ATU MD = BYP`. Connect a 50 ohm dummy load. Start at 1–2 W.
 6. Tune the band and key briefly (1–2 s). `BND END` must be gone.
