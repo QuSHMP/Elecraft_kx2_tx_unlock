@@ -1,4 +1,4 @@
-A stock KX2 stops at 25–28 MHz and shows `BND END`, and it blocks TX below
+A stock KX2 stops transmitting at various places on the spectrum and shows `BND END`, and it blocks TX below
 2 MHz. These three one-byte patches open the band gate.
 
 Tested on a KX2 with MCU 3.02: the 11 m patch (line 3023) only. The open-TX
