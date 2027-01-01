@@ -1,8 +1,8 @@
 A stock KX2 stops transmitting at various places on the spectrum and shows `BND END`, and it blocks TX below
 2 MHz. These three one-byte patches open the band gate.
 
-Tested on a KX2 with MCU 3.02: the 11 m patch (line 3023) only. The open-TX
-patch and the 160 m patch are checked by disassembly and byte compare, but
+Tested on a KX2 with MCU 3.02: the 11 m patch (line 3023) and open-TX 
+patch (line 3027). The 160 m patch are checked by disassembly and byte compare, but
 **not tested on hardware**.
 
 This is an unofficial user patch. Elecraft does not support it.
@@ -27,7 +27,7 @@ stock   :10BCD0009651010B24E10101E5BD07D0DF501808A2
 patched :10BCD0009651010B24D00101E5BD07D0DF501808B3
 ```
 
-**Row 3 — open TX gate (2–24 and 28–32 MHz)** — line 3027, `0x00BD11`, `E1` → `D0`
+**Row 3 — open TX gate (2–24 and 28–32 MHz); VERIFIED** — line 3027, `0x00BD11`, `E1` → `D0`
 
 ```
 stock   :10BD100006E12E50800B03E02B51090802E2F36A82
