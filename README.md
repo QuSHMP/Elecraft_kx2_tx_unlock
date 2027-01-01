@@ -1,5 +1,5 @@
-A stock KX2 stops transmitting at various places on the spectrum and shows `BND END`, and it blocks TX below
-2 MHz. These three one-byte patches open the band gate.
+A stock KX2 shows `BND END` when trying to transmit out of ham bands and it blocks TX below
+2 MHz. These three one-byte patches opens this.
 
 Tested on a KX2 with MCU 3.02: the 11 m patch (line 3023) and open-TX 
 patch (line 3027). The 160 m patch are checked by disassembly and byte compare, but
